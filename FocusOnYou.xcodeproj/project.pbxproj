@@ -256,11 +256,16 @@
 				DEVELOPMENT_TEAM = 8SPY56J4UM;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FocusOnYou 需要使用相机来拍摄照片";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "FocusOnYou 需要使用麦克风进行语音指导";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "FocusOnYou 需要保存照片到您的相册";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "FocusOnYou 需要访问相册来保存和导入照片";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +293,16 @@
 				DEVELOPMENT_TEAM = 8SPY56J4UM;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FocusOnYou 需要使用相机来拍摄照片";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "FocusOnYou 需要使用麦克风进行语音指导";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "FocusOnYou 需要保存照片到您的相册";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "FocusOnYou 需要访问相册来保存和导入照片";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
